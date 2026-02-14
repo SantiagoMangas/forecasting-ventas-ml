@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+env/
+.venv/
+venv/
+pip-wheel-metadata/
+
+# Jupyter
+.ipynb_checkpoints
+
+# Environment
+.env
+
+# Data
+data/raw/
+data/processed/
+
+# Models
+models/
+
+# VSCode
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
